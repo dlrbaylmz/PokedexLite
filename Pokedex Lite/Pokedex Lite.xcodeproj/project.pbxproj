@@ -1,0 +1,664 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		ED4303B32E65D84C00F2BC4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED4303942E65D84A00F2BC4A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED43039B2E65D84A00F2BC4A;
+			remoteInfo = "Pokedex Lite";
+		};
+		ED4303BD2E65D84C00F2BC4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED4303942E65D84A00F2BC4A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED43039B2E65D84A00F2BC4A;
+			remoteInfo = "Pokedex Lite";
+		};
+		ED4304122E65EDC000F2BC4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED4303942E65D84A00F2BC4A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ED43039B2E65D84A00F2BC4A;
+			remoteInfo = "Pokedex Lite";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ED43039C2E65D84A00F2BC4A /* Pokedex Lite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Pokedex Lite.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED4303B22E65D84C00F2BC4A /* Pokedex LiteTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Pokedex LiteTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED4303BC2E65D84C00F2BC4A /* Pokedex LiteUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Pokedex LiteUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED43040E2E65EDC000F2BC4A /* Pokedex LiteTestsNew.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Pokedex LiteTestsNew.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ED4303C42E65D84C00F2BC4A /* Exceptions for "Pokedex Lite" folder in "Pokedex Lite" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = ED43039B2E65D84A00F2BC4A /* Pokedex Lite */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		ED43039E2E65D84A00F2BC4A /* Pokedex Lite */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ED4303C42E65D84C00F2BC4A /* Exceptions for "Pokedex Lite" folder in "Pokedex Lite" target */,
+			);
+			path = "Pokedex Lite";
+			sourceTree = "<group>";
+		};
+		ED43040F2E65EDC000F2BC4A /* Pokedex LiteTestsNew */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Pokedex LiteTestsNew";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ED4303992E65D84A00F2BC4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED4303AF2E65D84C00F2BC4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED4303B92E65D84C00F2BC4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED43040B2E65EDC000F2BC4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ED4303932E65D84A00F2BC4A = {
+			isa = PBXGroup;
+			children = (
+				ED43039E2E65D84A00F2BC4A /* Pokedex Lite */,
+				ED43040F2E65EDC000F2BC4A /* Pokedex LiteTestsNew */,
+				ED43039D2E65D84A00F2BC4A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ED43039D2E65D84A00F2BC4A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED43039C2E65D84A00F2BC4A /* Pokedex Lite.app */,
+				ED4303B22E65D84C00F2BC4A /* Pokedex LiteTests.xctest */,
+				ED4303BC2E65D84C00F2BC4A /* Pokedex LiteUITests.xctest */,
+				ED43040E2E65EDC000F2BC4A /* Pokedex LiteTestsNew.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ED43039B2E65D84A00F2BC4A /* Pokedex Lite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED4303C52E65D84C00F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex Lite" */;
+			buildPhases = (
+				ED4303982E65D84A00F2BC4A /* Sources */,
+				ED4303992E65D84A00F2BC4A /* Frameworks */,
+				ED43039A2E65D84A00F2BC4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				ED43039E2E65D84A00F2BC4A /* Pokedex Lite */,
+			);
+			name = "Pokedex Lite";
+			packageProductDependencies = (
+			);
+			productName = "Pokedex Lite";
+			productReference = ED43039C2E65D84A00F2BC4A /* Pokedex Lite.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ED4303B12E65D84C00F2BC4A /* Pokedex LiteTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED4303CA2E65D84C00F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex LiteTests" */;
+			buildPhases = (
+				ED4303AE2E65D84C00F2BC4A /* Sources */,
+				ED4303AF2E65D84C00F2BC4A /* Frameworks */,
+				ED4303B02E65D84C00F2BC4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED4303B42E65D84C00F2BC4A /* PBXTargetDependency */,
+			);
+			name = "Pokedex LiteTests";
+			packageProductDependencies = (
+			);
+			productName = "Pokedex LiteTests";
+			productReference = ED4303B22E65D84C00F2BC4A /* Pokedex LiteTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ED4303BB2E65D84C00F2BC4A /* Pokedex LiteUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED4303CD2E65D84C00F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex LiteUITests" */;
+			buildPhases = (
+				ED4303B82E65D84C00F2BC4A /* Sources */,
+				ED4303B92E65D84C00F2BC4A /* Frameworks */,
+				ED4303BA2E65D84C00F2BC4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED4303BE2E65D84C00F2BC4A /* PBXTargetDependency */,
+			);
+			name = "Pokedex LiteUITests";
+			packageProductDependencies = (
+			);
+			productName = "Pokedex LiteUITests";
+			productReference = ED4303BC2E65D84C00F2BC4A /* Pokedex LiteUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		ED43040D2E65EDC000F2BC4A /* Pokedex LiteTestsNew */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED4304142E65EDC000F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex LiteTestsNew" */;
+			buildPhases = (
+				ED43040A2E65EDC000F2BC4A /* Sources */,
+				ED43040B2E65EDC000F2BC4A /* Frameworks */,
+				ED43040C2E65EDC000F2BC4A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED4304132E65EDC000F2BC4A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ED43040F2E65EDC000F2BC4A /* Pokedex LiteTestsNew */,
+			);
+			name = "Pokedex LiteTestsNew";
+			packageProductDependencies = (
+			);
+			productName = "Pokedex LiteTestsNew";
+			productReference = ED43040E2E65EDC000F2BC4A /* Pokedex LiteTestsNew.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED4303942E65D84A00F2BC4A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					ED43039B2E65D84A00F2BC4A = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					ED4303B12E65D84C00F2BC4A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = ED43039B2E65D84A00F2BC4A;
+					};
+					ED4303BB2E65D84C00F2BC4A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = ED43039B2E65D84A00F2BC4A;
+					};
+					ED43040D2E65EDC000F2BC4A = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = ED43039B2E65D84A00F2BC4A;
+					};
+				};
+			};
+			buildConfigurationList = ED4303972E65D84A00F2BC4A /* Build configuration list for PBXProject "Pokedex Lite" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ED4303932E65D84A00F2BC4A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ED43039D2E65D84A00F2BC4A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ED43039B2E65D84A00F2BC4A /* Pokedex Lite */,
+				ED4303B12E65D84C00F2BC4A /* Pokedex LiteTests */,
+				ED4303BB2E65D84C00F2BC4A /* Pokedex LiteUITests */,
+				ED43040D2E65EDC000F2BC4A /* Pokedex LiteTestsNew */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ED43039A2E65D84A00F2BC4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED4303B02E65D84C00F2BC4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED4303BA2E65D84C00F2BC4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED43040C2E65EDC000F2BC4A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ED4303982E65D84A00F2BC4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED4303AE2E65D84C00F2BC4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED4303B82E65D84C00F2BC4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED43040A2E65EDC000F2BC4A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ED4303B42E65D84C00F2BC4A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED43039B2E65D84A00F2BC4A /* Pokedex Lite */;
+			targetProxy = ED4303B32E65D84C00F2BC4A /* PBXContainerItemProxy */;
+		};
+		ED4303BE2E65D84C00F2BC4A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED43039B2E65D84A00F2BC4A /* Pokedex Lite */;
+			targetProxy = ED4303BD2E65D84C00F2BC4A /* PBXContainerItemProxy */;
+		};
+		ED4304132E65EDC000F2BC4A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ED43039B2E65D84A00F2BC4A /* Pokedex Lite */;
+			targetProxy = ED4304122E65EDC000F2BC4A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ED4303C62E65D84C00F2BC4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Pokedex Lite/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-Lite";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ED4303C72E65D84C00F2BC4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Pokedex Lite/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-Lite";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ED4303C82E65D84C00F2BC4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		ED4303C92E65D84C00F2BC4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ED4303CB2E65D84C00F2BC4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-LiteTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pokedex Lite.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pokedex Lite";
+			};
+			name = Debug;
+		};
+		ED4303CC2E65D84C00F2BC4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-LiteTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pokedex Lite.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pokedex Lite";
+			};
+			name = Release;
+		};
+		ED4303CE2E65D84C00F2BC4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-LiteUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Pokedex Lite";
+			};
+			name = Debug;
+		};
+		ED4303CF2E65D84C00F2BC4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-LiteUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Pokedex Lite";
+			};
+			name = Release;
+		};
+		ED4304152E65EDC000F2BC4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-LiteTestsNew";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pokedex Lite.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pokedex Lite";
+			};
+			name = Debug;
+		};
+		ED4304162E65EDC000F2BC4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "proje.Pokedex-LiteTestsNew";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pokedex Lite.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pokedex Lite";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ED4303972E65D84A00F2BC4A /* Build configuration list for PBXProject "Pokedex Lite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED4303C82E65D84C00F2BC4A /* Debug */,
+				ED4303C92E65D84C00F2BC4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED4303C52E65D84C00F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex Lite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED4303C62E65D84C00F2BC4A /* Debug */,
+				ED4303C72E65D84C00F2BC4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED4303CA2E65D84C00F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex LiteTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED4303CB2E65D84C00F2BC4A /* Debug */,
+				ED4303CC2E65D84C00F2BC4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED4303CD2E65D84C00F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex LiteUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED4303CE2E65D84C00F2BC4A /* Debug */,
+				ED4303CF2E65D84C00F2BC4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ED4304142E65EDC000F2BC4A /* Build configuration list for PBXNativeTarget "Pokedex LiteTestsNew" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED4304152E65EDC000F2BC4A /* Debug */,
+				ED4304162E65EDC000F2BC4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ED4303942E65D84A00F2BC4A /* Project object */;
+}
